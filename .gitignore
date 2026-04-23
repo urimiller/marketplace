@@ -1,0 +1,17 @@
+# Dependencies
+node_modules/
+
+# Environment / secrets
+.env
+
+# Runtime data
+data/market-state.json
+data/cert-config.json
+data/cert-last-run.log
+
+# macOS metadata
+._*
+.DS_Store
+
+# Logs
+*.log
